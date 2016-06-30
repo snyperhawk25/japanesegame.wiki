@@ -16,11 +16,14 @@ Here you can find answers, explanations, and help for anything within KissaVocab
 ###_Information Security Policy_
 
    
+    
 
 ## Download KissaVocab for PC and Android
 
 Follow the link here to download the game.
 
+    
+    
 
 ## Credit and Acknowledgment
 
