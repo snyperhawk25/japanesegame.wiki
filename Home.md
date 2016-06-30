@@ -15,11 +15,7 @@ Here you can find answers, explanations, and help for anything within KissaVocab
 
 ###_Information Security Policy_
 
-
-
-
-
-
+   
 
 ## Download KissaVocab for PC and Android
 
