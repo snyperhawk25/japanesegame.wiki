@@ -19,7 +19,7 @@ Here you can find answers, explanations, and help for anything within KissaVocab
 
 ###_Troubleshooting_
 
-- Troubleshooting Help    
+- Troubleshooting Help
    
     
 ## Download KissaVocab for PC and Android
