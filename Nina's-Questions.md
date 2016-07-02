@@ -1,6 +1,4 @@
-# **Nina's Questions**
-
-##_Game Learning Objective_
+##_Game Objective_
 
 The goal of Nina's Questions is to be exposed to the vocabulary seen in class via multiple choice style questions. By interacting with this vocabulary outside of the lecture, it may become easier to recognize and work with. 
 
