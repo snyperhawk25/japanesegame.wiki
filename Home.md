@@ -1,10 +1,12 @@
 # **Welcome to the KissaVocab wiki!**
 
-Here you can find answers, explanations, and help for anything within KissaVocab.
-
 ![KissaVocab Logo](https://github.com/snyperhawk25/japanesegame/blob/master/art/Logo/KissaVocabLogo.png)
 
 ## Table Of Contents
+
+###_About KissaVocab_
+
+- A Little About KissaVocab
 
 ###_Game Explanations_
 
