@@ -13,15 +13,22 @@ Here you can find answers, explanations, and help for anything within KissaVocab
 - Food Frenzy (Food Vocab)
 - Time Is Numbered (Number Games)
 
-###_Information Security Policy_
+###_Information And Security_
 
+- Information And Security
+
+###_Troubleshooting_
+
+- Troubleshooting Help
    
     
-
 ## Download KissaVocab for PC and Android
 
-Follow the link here to download the game.
+KissaVocab is available for the following platforms:
 
+- Android (2.3.3 or Higher). [KissaVocab for Android](www.google.ca) LINK NEEDS UPDATING
+- Windows (32-bit Application). [KissaVocab for PC](www.gogle.ca) LINK NEEDS UPDATING
+- (PENDING) OS X
     
     
 
