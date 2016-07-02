@@ -1,10 +1,10 @@
 ##_Game Objective_
 
-The goal of Nina's Questions is to be exposed to the vocabulary seen in class via multiple choice style questions. By interacting with this vocabulary outside of the lecture, it may become easier to recognize and work with. 
+The goal of Nina's Questions is just to answer questions that Nina has created based on the new vocabulary seen in class. Try to get the highest score possible!
 
 ##_Game Instructions_
 
-Answer the question provided at the top of the screen with one of the four answer buttons found at the bottom of the screen. There will always be one correct answer and three incorrect answers, shuffled randomly among the four buttons. Once an answer has been pressed, you will hear a sound indicating whether the submitted answer was CORRECT (a 'ding' sound), or WRONG (a 'buzzer' sound). If the pressed answer was correct, the current score, located between the four on-screen answers, will be incremented. Another question will be loaded up 
+Answer the question provided at the top of the screen with one of the four answer buttons found at the bottom of the screen. There will always be one correct answer and three incorrect answers, shuffled randomly among the four buttons. A red arrow may appear if the question is too long to be fully displayed in the question area. Use your finger/mouse to scroll or swipe down the question, or press the arrow to be automatically scrolled down. Double clicking/tapping the question will zoom back to the top of the question. Once an answer has been pressed, you will hear a sound indicating whether the submitted answer was CORRECT (a 'ding' sound), or WRONG (a 'buzzer' sound). If the pressed answer was correct, the current score, located between the four on-screen answers, will be incremented. Another question will be loaded up immediately after pressing an answer. 
 
 ##_Submitting Your Score_
 
