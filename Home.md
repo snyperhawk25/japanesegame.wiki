@@ -4,26 +4,26 @@
 
 ###_About_
 
-- [Introduction To KissaVocab](https://github.com/snyperhawk25/japanesegame/wiki/Introduction-To-KissaVocab) CL
+- [Introduction To KissaVocab](https://github.com/snyperhawk25/japanesegame/wiki/Introduction-To-KissaVocab)
 
 ###_Download_
 
-- [Download KissaVocab](https://github.com/snyperhawk25/japanesegame/wiki/Download-KissaVocab) CL
+- [Download KissaVocab](https://github.com/snyperhawk25/japanesegame/wiki/Download-KissaVocab)
 
 ###_Game Explanations_
 
-- [Nina's Questions (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina's-Questions) UL
-- [Item Identity (Item Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Item-Identity) CL
-- [Food Frenzy (Food Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Food-Frenzy) CL
-- [Time Is Numbered (Number Games)](https://github.com/snyperhawk25/japanesegame/wiki/Time-IS-Numbered) CL
+- [Nina's Questions (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina's-Questions)
+- [Item Identity (Item Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Item-Identity)
+- [Food Frenzy (Food Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Food-Frenzy)
+- [Time Is Numbered (Number Games)](https://github.com/snyperhawk25/japanesegame/wiki/Time-IS-Numbered)
 
 ###_Information And Security_
 
-- [Information And Security](https://github.com/snyperhawk25/japanesegame/wiki/Information-And-Security) CL
+- [Information And Security](https://github.com/snyperhawk25/japanesegame/wiki/Information-And-Security)
 
 ###_Troubleshooting_
 
-- [Troubleshooting Help](https://github.com/snyperhawk25/japanesegame/wiki/Troubleshooting-Help) CL
+- [Troubleshooting Help](https://github.com/snyperhawk25/japanesegame/wiki/Troubleshooting-Help)
    
     
 ![KissaVocab Logo](https://github.com/snyperhawk25/japanesegame/blob/master/art/Logo/KissaVocabLogo.png)
