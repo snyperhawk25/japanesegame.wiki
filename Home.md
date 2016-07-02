@@ -12,7 +12,7 @@
 
 ###_Game Explanations_
 
-- [Nina's Questions (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina_s-Questions) UL
+- [Nina's Questions (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina's-Questions) UL
 - [Item Identity (Item Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Item-Identity) CL
 - [Food Frenzy (Food Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Food-Frenzy) CL
 - [Time Is Numbered (Number Games)](https://github.com/snyperhawk25/japanesegame/wiki/Time-IS-Numbered) CL
