@@ -1,1 +1,7 @@
-nn
+##_Information: What Is Collected, and How We Collect It_
+
+KissaVocab does not collect any sensitive information, of any kind, from its user. The only thing we collect is a unique 'Player ID' string, in order to differentiate you from other players. There is no information about you tied to that Player ID string, and in accordance with University of British Columbia policy, cannot be associated with your student number unless you have given explicit consent to do so. We collect it automatically when you download the application, and it will be different across each platform/device that you download it on. It is uploaded to our application's database service.
+
+##_Security: How Is Information Stored, and Who Has Access To It_
+
+KissaVocab uses App42 Cloud API as its application's database service. Information is stored under our account [UPDATE EMAIL ADDRESS HERE](www.google.ca), and is protected by the account's password. The information itself is stored in plaintext, as it is not considered sensitive in nature. If a student has consented to associate their student number with their Player ID, that association will NEVER be made on KissaVocab's database service (ie. Your student number will never be hosted by KissaVocab). That information would likely only be known between the student and the professor (Nina Langton), and would be stored somewhere separate and protected. The only access to that information would be through Nina Langton. I, as the developer, will not have access to the information once I am finished with the project, unless specifically reinstated by Nina.
