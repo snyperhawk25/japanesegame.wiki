@@ -1,6 +1,5 @@
 ###_KissaVocab is available for the following platforms:_
 
-- Android (2.3.3 or Higher). [KissaVocab for Android](www.google.ca) UL
-- Windows (32-bit Application). [KissaVocab for PC](www.gogle.ca) UL
-- (PENDING) OS X
-    
+- [KissaVocab for Android (2.3.3 or Higher)](www.google.ca) UL
+- [KissaVocab for Windows (32-bit Application)](www.google.ca) UL
+- **(DELAYED)** KissaVocab for OS X    
