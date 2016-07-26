@@ -1,6 +1,6 @@
 ## Learning Objectives of KissaVocab
 
-The goal of KissaVocab is to provide an additional platform for Nina Langton's students to engage with the vocabulary they are learning in class. This is achieved using games based on a multiple choice question style model, with varying objectives like accuracy, speed and repetition. By encouraging students to interact with the vocabulary outside of their lectures, it is the hope that the vocabulary may become easier to recall, recognize, and work with in the future.
+The goal of KissaVocab is to provide an additional platform for students of Beginning Japanese to engage with the vocabulary they are learning in class. The vocabulary is based on the first chapters of the textbook, *Genki*. This is achieved using games based on a multiple choice question style model, with varying objectives like accuracy, speed and repetition. By encouraging students to interact with the vocabulary outside of their lectures, it is the hope that the vocabulary may become easier to recall, recognize, and work with in the future.
 
 
 ## Credit and Acknowledgment
