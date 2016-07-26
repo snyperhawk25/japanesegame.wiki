@@ -1,6 +1,6 @@
 ##_Game Objective_
 
-The goal of Nina's Questions is just to answer questions that Nina has created based on the new vocabulary seen in class. Try to get the highest score possible!
+The goal of Sensei’s Sentence Quiz is just to answer questions that Nina has created based on the new vocabulary seen in class. Try to get the highest score possible!
 
 ##_Game Instructions_
 
@@ -8,4 +8,4 @@ Answer the question provided at the top of the screen with one of the four answe
 
 ##_Submitting Your Score_
 
-You can (optionally) submit your score at the end of your Nina's Question session. You are only allowed to submit ONE score per game session, so be sure to do it before you return to the menu. To submit your score, press the green 'Submit Score' button in the top right corner of the screen. There may be a slight delay, but once the score is submitted successfully, the button will turn blue and read 'Submitted' and the score value that was submitted. If there was a problem submitting the score, or if a previous score was submitted, the button will turn red and will say 'No Duplicates'.
+You can (optionally) submit your score before ending your Sensei’s Sentence Quiz session. You are only allowed to submit ONE score per game session, so be sure to do it before you return to the menu. To submit your score, press the green 'Submit Score' button in the top right corner of the screen. There may be a slight delay, but once the score is submitted successfully, the button will turn blue and read 'Submitted' and the score value that was submitted. If there was a problem submitting the score, or if a previous score was submitted, the button will turn red and will say 'No Duplicates'.
