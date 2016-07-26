@@ -12,10 +12,10 @@
 
 ###_Game Explanations_
 
-- [Nina's Questions (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina's-Questions)
-- [Item Identity (Item Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Item-Identity)
-- [Food Frenzy (Food Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Food-Frenzy)
-- [Time Is Numbered (Number Games)](https://github.com/snyperhawk25/japanesegame/wiki/Time-IS-Numbered)
+- [Sensei’s Sentence Quiz (Dynamic Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Nina's-Questions)
+- [Yakuza Vocab (Item Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Item-Identity)
+- [Kaiten Vocab (Food Vocab)](https://github.com/snyperhawk25/japanesegame/wiki/Food-Frenzy)
+- [Time To Defuse (Number Games)](https://github.com/snyperhawk25/japanesegame/wiki/Time-IS-Numbered)
 
 ###_Information And Security_
 
