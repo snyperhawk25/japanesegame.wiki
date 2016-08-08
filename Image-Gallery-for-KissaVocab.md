@@ -1,5 +1,5 @@
 
-##_Main Menu_
+##_[Main Menu](https://www.google.ca/)_
 >
 This is the main menu of the KissaVocab, when you can choose one of the four games within.
 >
