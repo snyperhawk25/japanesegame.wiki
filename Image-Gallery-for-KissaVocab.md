@@ -12,4 +12,4 @@ The points breakdown for answering a question looks like this:
 
 A question will appear in the top cente
 
-![KissaVocab Main Menu](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotMenu.jpg)
+![KissaVocab Main Menu](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotMenu.JPG)
