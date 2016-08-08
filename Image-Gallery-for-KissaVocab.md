@@ -1,4 +1,4 @@
-##_Game Objective_
+##_Photos from KissaVocab_
 
 You are a customer
 
@@ -11,3 +11,5 @@ The points breakdown for answering a question looks like this:
 ##_Title_
 
 A question will appear in the top cente
+
+![KissaVocab Main Menu](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotMenu.jpg)
