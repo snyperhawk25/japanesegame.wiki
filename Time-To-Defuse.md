@@ -10,7 +10,7 @@ In each level, a block of text will appear at the bottom of the screen, explaini
 
 > Level 1: **Tick-Toc**
 
-     'You see a clock on the wall, but it is not set to the correct time. You hear a very suspicious ticking sound coming from the clock, making you suddenly nervous. What time is shown on the clock?'
+     'You hear a very suspicious ticking sound coming from the clock, making you suddenly nervous. What time is shown on the clock?'
 There are four clock times displayed in buttons around the clock. Choose the button that contains the time that is indicated by the clock in the center of the screen.
 > Level 2: **Find The Building**
 
