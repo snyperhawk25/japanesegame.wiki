@@ -10,19 +10,21 @@ In each level, a block of text will appear at the bottom of the screen, explaini
 Here is the text seen on each of the levels, with further explanation:
 
 
->Level 1: **Tick-Toc**
+>
+Level 1: **Tick-Toc**
 
      'You hear a very suspicious ticking sound coming from the clock, making you suddenly nervous. What time is shown on the clock?'
 There are four clock times displayed in buttons around the clock. Choose the button that contains the time that is indicated by the clock in the center of the screen.
- 
+>
 
->Level 2: **Find The Building**
+>
+Level 2: **Find The Building**
 
->     'The bomb is on this street in building [#]. Click on the sign for that building.'
+     'The bomb is on this street in building [#]. Click on the sign for that building.'
 There are four signs located on or by the building they relate to. The signs each have a number in them, designating the number of the building. The question asks the player to click on the sign with the correct number, in order to enter that building.
+>
 
-
-
+>
 Level 3: **Backup And Rapport**
 
      'The building is patrolled by bad guys. Your backup can get rid of them for you if you tell them how many there are.'
