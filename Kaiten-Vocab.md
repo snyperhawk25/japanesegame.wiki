@@ -1,3 +1,5 @@
+![Kaiten](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotKaiten.JPG)
+
 ##_Game Objective_
 
 You are a customer at a *kaiten zushi* (conveyor belt sushi) restaurant, sitting on the left side of the screen. Pick the food item from the questions as quickly as possible, and try to reach a score of **1000** as fast as you can.
