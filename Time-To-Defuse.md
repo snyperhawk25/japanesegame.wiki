@@ -5,7 +5,9 @@ You discover that there is a bomb that must be defused, and it's all up to you. 
 
 ##_Game Instructions_
 
-In each level, a block of text will appear at the bottom of the screen, explaining the situation and the instructions for the level. Here is the text seen on each of the levels, with further explanation:
+In each level, a block of text will appear at the bottom of the screen, explaining the situation and the instructions for the level. 
+
+Here is the text seen on each of the levels, with further explanation:
 
 
 > Level 1: **Tick-Toc**
