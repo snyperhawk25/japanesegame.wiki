@@ -11,7 +11,7 @@ Here is the text seen on each of the levels, with further explanation:
 
 
 >Level 1: **Tick-Toc**
-![defuse1](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotDefuse1.JPG)
+
      'You hear a very suspicious ticking sound coming from the clock, making you suddenly nervous. What time is shown on the clock?'
 There are four clock times displayed in buttons around the clock. Choose the button that contains the time that is indicated by the clock in the center of the screen.
  
