@@ -1,3 +1,5 @@
+![Sensei](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotQuiz.JPG)
+
 ##_Game Objective_
 
 The goal of Sensei’s Sentence Quiz is for the player to choose the appropriate word in order to make a meaningful sentence. Try to get the highest score possible!
