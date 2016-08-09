@@ -1,3 +1,5 @@
+![yakuza1](https://github.com/snyperhawk25/japanesegame/blob/master/gallery/screenshotYakuza1.JPG)
+
 ##_Game Objective_
 
 You are the player on the left side of the screen. There is a Yakuza gangster, on the right of the screen, who is out to cause you harm. Answer the questions correctly to keep him away from you, or else he will get closer and you will lose your life. Try to answer as many questions as possible, but if you make 3 mistakes you will lose your life.
