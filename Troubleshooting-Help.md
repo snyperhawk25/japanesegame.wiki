@@ -8,7 +8,7 @@ This is the general format of the file, for future reference:
 
 >
 - **1**
-- **Question 1?**
+- **This is the question being asked?**
 - **Answer A**
 - **Answer B**
 - **Answer C**
