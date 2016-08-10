@@ -28,6 +28,6 @@ This is an example of the general formatting of the file, for future reference:
 
 Some other important things to mention about creating the file:
 
-- The name of the file **MUST** be **'customGameLevels'**, and it must be a text (.txt) file.
+- The name of the file **MUST** be **'customGameLevels'**, and it **MUST be a text (.txt) file**.
 - Do not leave any extra newlines or space characters at the beginning or end of the file, or between each question.
 - Do not write the question number in the question text area. (Ex. "Question 1 Is this the question?" )
