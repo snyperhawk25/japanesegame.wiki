@@ -1,18 +1,18 @@
-I really do not have very much in the way of Troubleshooting or Help
-
 #_Nina's Questions Help_
 
-##_Formatting the 'customGameLevel' File_
+I really do not have very much in the way of Troubleshooting or Help. However, here are the most important things:
 
-This is the general format of the file, for future reference:
+##_Formatting the 'customGameLevels.txt' File_
+
+This is an example of the general formatting of the file, for future reference:
 
 >
 - **1**
 - **This is the question being asked?**
-- **Answer A**
-- **Answer B**
-- **Answer C**
-- **Answer D**
+- **First Answer**
+- **Second Answer**
+- **Third Answer**
+- **Fourth Answer**
 - **A**
 - **Medium**
 >
@@ -25,3 +25,9 @@ This is the general format of the file, for future reference:
 6. This is Answer D Text. This is where Answer D should go. Try to keep it under 25 characters.
 7. This is the Correct Answer letter. This should be the letter ('A','B','C',or 'D') of the correct answer.
 8. This is an unimplemented feature. Just write either "Easy", "Medium", or "Hard". Don't forget this!
+
+Some other important things to mention about creating the file:
+
+- The name of the file **MUST** be **'customGameLevels'**, and it must be a text (.txt) file.
+- Do not leave any extra newlines or space characters at the beginning or end of the file, or between each question.
+- Do not write the question number in the question text area. (Ex. "Question 1 Is this the question?" )
