@@ -7,27 +7,27 @@ I really do not have very much in the way of Troubleshooting or Help. However, h
 This is an example of the general formatting of the file, for future reference:
 
 >
-- **1**
+- **0008**
 - **This is the question being asked?**
 - **First Answer**
 - **Second Answer**
 - **Third Answer**
 - **Fourth Answer**
-- **A**
+- **1**
 - **Medium**
 >
 
-1. This is the Question ID Number. It is used to identify the question if students see a problem with it.
+1. This is the Question ID Number. It is a unique number used to identify the question if students see a problem with it.
 2. This is the Question Text. This is where the actual question should go.
-3. This is Answer A Text. This is where Answer A should go. Try to keep it under 25 characters.
-4. This is Answer B Text. This is where Answer B should go. Try to keep it under 25 characters.
-5. This is Answer C Text. This is where Answer C should go. Try to keep it under 25 characters.
-6. This is Answer D Text. This is where Answer D should go. Try to keep it under 25 characters.
-7. This is the Correct Answer letter. This should be the letter ('A','B','C',or 'D') of the correct answer.
-8. This is an unimplemented feature. Just write either "Easy", "Medium", or "Hard". Don't forget this!
+3. This is the Answer 1 Text. This is where Answer A should go. Try to keep it under 15 characters.
+4. This is the Answer 2 Text. This is where Answer B should go. Try to keep it under 15 characters.
+5. This is the Answer 3 Text. This is where Answer C should go. Try to keep it under 15 characters.
+6. This is the Answer 4 Text. This is where Answer D should go. Try to keep it under 15 characters.
+7. This is the Correct Answer Number. This should be the Number of the correct answer, where the numbers 1 through 4 correspond to the first fourth answers, respectively. (i.e: '1 = 'A', '2' = 'B', '3' = 'C', and '4' = 'D').
+8. This is an unimplemented feature. Just write either "Easy", "Medium", or "Hard". **Don't forget this!**
 
 Some other important things to mention about creating the file:
 
 - The name of the file **MUST** be **'customGameLevels'**, and it **MUST be a text (.txt) file**.
 - Do not leave any extra newlines or space characters at the beginning or end of the file, or between each question.
-- Do not write the question number in the question text area. (Ex. "Question 1 Is this the question?" )
+- Do not write the question number in the question text area. (Ex. Do not write "Question 1 Is this the question?" )
