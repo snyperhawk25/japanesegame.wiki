@@ -47,5 +47,4 @@ Some other important things to mention about creating the file:
 - Description: [Write something here. I would recommend the date, or what the new information in the file is].
 >
 
-6. Drag (or Click) the file into the **Upload Box**.
-7. **Submit**
+Then, Drag (or Click) the file into the **Upload Box** and hit **Submit**.
