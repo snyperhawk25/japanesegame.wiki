@@ -39,11 +39,13 @@ Some other important things to mention about creating the file:
 3. We want to delete the existing file first, so click on the **Blue Arrow under the Manage column**. Click **Delete** and confirm.
 4. Click on **Upload File** button above.
 5. Enter in the relevant information:
+
 >
 - File name: **"customGameLevels.txt"** (this must be character-exact).
 - User Name: [This field is not needed].
 - Type: **TXT** (by selecting it from the dropdown menu).
 - Description: [Write something here. I would recommend the date, or what the new information in the file is].
 >
+
 6. Drag (or Click) the file into the **Upload Box**.
 7. **Submit**
