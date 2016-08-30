@@ -2,7 +2,7 @@
 
 I really do not have very much in the way of Troubleshooting or Help. However, here are the most important things:
 
-##_Formatting the 'customGameLevels.txt' File_
+##_Writing the 'customGameLevels.txt' File_
 
 This is an example of the general formatting of the file, for future reference:
 
@@ -31,3 +31,19 @@ Some other important things to mention about creating the file:
 - The name of the file **MUST** be **'customGameLevels'**, and it **MUST be a text (.txt) file**.
 - Do not leave any extra newlines or space characters at the beginning or end of the file, or between each question.
 - Do not write the question number in the question text area. (Ex. Do not write "Question 1 Is this the question?" )
+
+
+##_Uploading a new 'customGameLevels.txt' File_
+1. Once into App42, click on **Storage** is the left tab.
+2. Click on the **File** menu on the left.
+3. We want to delete the existing file first, so click on the **Blue Arrow under the Manage column**. Click **Delete** and confirm.
+4. Click on **Upload File** button above.
+5. Enter in the relevant information:
+>
+- File name: **"customGameLevels.txt"** (this must be character-exact).
+- User Name: [This field is not needed].
+- Type: **TXT** (by selecting it from the dropdown menu).
+- Description: [Write something here. I would recommend the date, or what the new information in the file is].
+>
+6. Drag (or Click) the file into the **Upload Box**.
+7. **Submit**
