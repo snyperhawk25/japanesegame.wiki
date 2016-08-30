@@ -6,7 +6,7 @@ The goal of KissaVocab is to provide an additional platform for students of Begi
 ## Credit and Acknowledgment
 
 I would like to thank [Nina Langton](http://fccs.ok.ubc.ca/faculty/nlangton.html) and the University of British Columbia at Okanagan for funding and supporting this project. Thanks additionally to:
-* Ilerioluwa Oyedele, for the technical advice.
+* [Ilerioluwa Oyedele](https://twitter.com/ilerioyedele), for the technical advice.
 * [Julia Lin](https://www.facebook.com/julia.hys), for testing feedback and additional audio asset creation.
 * [Kate Eggleston](http://www.keggleston-art.wix.com/keggleston-art), for the visual assets. 
 * [Duncan Szarmes](https://github.com/szarmes), for the initial implementation of "Time Is Numbered".
