@@ -1,6 +1,6 @@
 ##_Information: What Is Collected, and How We Collect It_
 
-KissaVocab does not collect any sensitive information, of any kind, from its user. The only thing we collect is a unique 'Player ID' string, in order to differentiate you from other players. There is no information about you tied to that Player ID string, and in accordance with University of British Columbia policy, cannot be associated with your student number unless you have given explicit consent to do so. We collect it automatically when you download the application, and it will be different across each platform/device that you download it on. It is uploaded to our application's database service.
+KissaVocab does not collect any sensitive information, of any kind, from its user. The only thing we collect is a unique 'Player ID' string, in order to differentiate you from other players. There is no information about you tied to that Player ID string, and in accordance with University of British Columbia policy, cannot be associated with your student number unless you have given explicit consent to do so. We collect the 'PlayerID' string automatically when you download the application, and it will be different across each platform/device that you download it on. It is uploaded to our application's database service.
 
 ##_Security: How Is Information Stored, and Who Has Access To It_
 
